@@ -1,0 +1,11 @@
+# Secrets: pass them at run time with --env-file / -e, never bake them into the image.
+**/.env
+**/.env.*
+# Local state and build output
+**/node_modules
+**/.venv
+**/__pycache__
+**/*.pyc
+backend/workspaces
+frontend/dist
+.git
