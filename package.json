@@ -1,0 +1,17 @@
+{
+  "name": "codeforge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "CodeForge: AI build pipeline with a Python backend (backend/) and a React UI (frontend/). Root scripts drive both.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "postinstall": "node scripts/setup.mjs",
+    "setup": "node scripts/setup.mjs",
+    "build": "npm --prefix frontend run build",
+    "smoke": "node scripts/backend.mjs smoke",
+    "test": "npm run build && node scripts/backend.mjs test",
+    "start": "node scripts/backend.mjs start"
+  }
+}
